@@ -4,6 +4,7 @@ import java.util.Scanner;
 
 /*
  * DA AVVIARE PER SECONDO
+ * QUANDO CHIEDE LA CANZONE INSERIRE "test.mp3" ALTRIMENTI DARà ERRORE
  * Client UDP che
  * -invia il nome di una canzone mp3 al server
  * -riceve i pacchetti UDP
